@@ -1,0 +1,30 @@
+[project]
+name = "jsonyamlcore"
+version = "0.1.0"
+description = "GUI-independent core for viewing and editing JSON and YAML documents."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "fangface" }]
+dependencies = [
+    "jsonschema>=4.26.0",
+    "ruamel.yaml>=0.19.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/fangface-hub/jsonyamlcore"
+Repository = "https://github.com/fangface-hub/jsonyamlcore"
+
+[build-system]
+requires = ["hatchling>=1.33.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jsonyamlcore"]
+
+[dependency-groups]
+dev = ["pytest>=9.1.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
