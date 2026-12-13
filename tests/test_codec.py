@@ -51,3 +51,11 @@ def test_unknown_yaml_option_is_rejected():
 
     with pytest.raises(ValueError, match="Unknown YAML option"):
         dump_document({"a": 1}, "yaml", yaml_options={"bogus": 1})
+
+
+def test_nan_is_rejected_by_default_but_can_be_explicitly_enabled():
+    import pytest
+
+    with pytest.raises(ValueError):
+        dump_document({"a": float("nan")}, "json")
+    assert "NaN" in dump_document({"a": float("nan")}, "json", json_options={"allow_nan": True})

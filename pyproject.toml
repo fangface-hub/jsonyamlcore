@@ -1,6 +1,6 @@
 [project]
 name = "jsonyamlcore"
-version = "0.1.0"
+version = "0.1.1"
 description = "GUI-independent core for viewing and editing JSON and YAML documents."
 readme = "README.md"
 requires-python = ">=3.12"
