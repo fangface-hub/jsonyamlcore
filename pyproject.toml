@@ -1,6 +1,6 @@
 [project]
 name = "jsonyamlcore"
-version = "0.1.1"
+version = "0.1.2"
 description = "GUI-independent core for viewing and editing JSON and YAML documents."
 readme = "README.md"
 requires-python = ">=3.12"
@@ -14,6 +14,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://github.com/fangface-hub/jsonyamlcore"
 Repository = "https://github.com/fangface-hub/jsonyamlcore"
+Documentation = "https://fangface-hub.github.io/jsonyamlcore/"
 
 [build-system]
 requires = ["hatchling>=1.33.0"]
@@ -24,6 +25,7 @@ packages = ["src/jsonyamlcore"]
 
 [dependency-groups]
 dev = ["pytest>=9.1.1"]
+docs = ["sphinx>=8.2.3"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
